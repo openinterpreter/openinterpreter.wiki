@@ -1,6 +1,6 @@
 # Open Interpreter Roadmap
 
-This roadmap outlines our near-term and long-term priorities for advancing Open Interpreter's capabilities and accessibility.
+This is a scratch page / template for now (a more complete one is in the Discord).
 
 ## Near-Term Roadmap
 
