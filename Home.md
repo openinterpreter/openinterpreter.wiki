@@ -47,3 +47,38 @@ This roadmap outlines our near-term and long-term priorities for advancing Open 
 - [ ] **Non-Programmer Support**
   - [ ] No-code mode to show explanations without full code
   - [ ] Curated use cases and examples for non-developers
+
+Project management roadmap:
+
+issues
+- labels
+  - enhancements
+  - bugs
+- templates
+- pin most common issues with answers
+- close duplicates and redirect
+
+discussions
+- q&a
+- issues that are q&a or resolved issues should be moved to discussions
+
+wiki
+- ensure it is restricted to collaborators
+- prefer docs folder, but wiki can be used for meta like roadmap
+
+docs
+- create dedicated folder for docs
+- add links to most important docs in README
+
+discord
+- enable community
+- add forum for q&a
+- add forum for feature requests/feedback
+- github should be source of truth
+  - discord answers should point to github answers
+  - if an answer does not exist on github, it should be created there
+
+personell
+- community managers
+- discord mods
+- developers?
