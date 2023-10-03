@@ -20,7 +20,7 @@
   - [x] Separate core interpreter loop from model interfaces
 
 - [ ] **Testing & Stability**
-  - [ ] Expand test suite coverage (Note: I used `y` because Markdown checkboxes only understand `[ ]` or `[x]`)
+  - [ ] Expand test suite coverage
   - [ ] Fix Windows compatibility issues
   - [ ] Resolve Code Llama integration problems
 
