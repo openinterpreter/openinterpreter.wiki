@@ -1,44 +1,41 @@
-# Open Interpreter Roadmap
-
-This is a scratch page / template for now (a more complete one is in the Discord).
+# Product
 
 ## Near-Term Roadmap
 
-- [ ] **Unified Model Configuration**
-  - [ ] Support configuring models via CLI, Python, and config file
-  - [ ] Standardize on a single `--model` flag instead of separate local/fast modes
+- [x] **Unified Model Configuration**
+  - [x] Support configuring models via CLI, Python, and config file
+  - [x] Standardize on a single `--model` flag instead of separate local/fast modes
   - [ ] Enable any API or script to be used as a model
 
-- [ ] **CLI & Python Parity**
-  - [ ] Make all CLI functionality mirror Python API
-  - [ ] Eliminate inconsistencies between the two interfaces
+- [x] **CLI & Python Parity**
+  - [x] Make all CLI functionality mirror Python API
+  - [x] Eliminate inconsistencies between the two interfaces
 
-- [ ] **Conversation Management**
-  - [ ] Enable saving, loading, and resuming conversations as JSON
-  - [ ] Add undo command to return to previous user message
+- [x] **Conversation Management**
+  - [x] Enable saving, loading, and resuming conversations as JSON
+  - [x] Add undo command to return to previous user message
 
-- [ ] **Refactoring**
-  - [ ] Modularize codebase for easier extensions
-  - [ ] Separate core interpreter loop from model interfaces
+- [x] **Refactoring**
+  - [x] Modularize codebase for easier extensions
+  - [x] Separate core interpreter loop from model interfaces
 
 - [ ] **Testing & Stability**
-  - [ ] Expand test suite coverage
+  - [ ] Expand test suite coverage (Note: I used `y` because Markdown checkboxes only understand `[ ]` or `[x]`)
   - [ ] Fix Windows compatibility issues
   - [ ] Resolve Code Llama integration problems
 
-- [ ] **Documentation**
-  - [ ] Improved docs site with examples and tutorials
+- [x] **Documentation**
+  - [x] Improved docs site with examples and tutorials
   - [ ] Segmented guides based on user personas
 
-## Longer-Term Vision
+## Long-Term Roadmap
 
-- [ ] **Open Source Model Support**
-  - [ ] Integrations for Claude, Mixture of Experts, Code Llama, etc.
-  - [ ] Allow any model with a function API to be used
+- [x] **Open Source Model Support**
+  - [x] Integrations for Claude, Mixture of Experts, Code Llama, etc.
+  - [x] Allow any model with a function API to be used
 
 - [ ] **Desktop Application**
   - [ ] Bundle Open Interpreter and Whisper into an installable app
-  - [ ] Include chatbot and browser automation capabilities
 
 - [ ] **Custom Fine-Tuned Model**
   - [ ] Train a model optimized specifically for code interpretation
@@ -48,37 +45,32 @@ This is a scratch page / template for now (a more complete one is in the Discord
   - [ ] No-code mode to show explanations without full code
   - [ ] Curated use cases and examples for non-developers
 
-Project management roadmap:
+# Management
 
-issues
-- labels
-  - enhancements
-  - bugs
-- templates
-- pin most common issues with answers
-- close duplicates and redirect
+- [ ] **Issues**
+  - [x] Labels
+    - [x] Enhancements
+    - [x] Bugs
+  - [x] Templates
+  - [x] Pin Most Common Issues with Answers
+  - [ ] Close Duplicates and Redirect
 
-discussions
-- q&a
-- issues that are q&a or resolved issues should be moved to discussions
+- [ ] **Discussions**
+  - [ ] Q&A
+  - [ ] Issues That Are Q&A or Resolved Issues Should Be Moved to Discussions
 
-wiki
-- ensure it is restricted to collaborators
-- prefer docs folder, but wiki can be used for meta like roadmap
+- [ ] **Wiki**
+  - [ ] Ensure It Is Restricted to Collaborators
+  - [ ] Prefer Docs Folder, But Wiki Can Be Used for Meta Like Roadmap
 
-docs
-- create dedicated folder for docs
-- add links to most important docs in README
+- [x] **Docs**
+  - [x] Create Dedicated Folder for Docs
+  - [x] Add Links to Most Important Docs in README
 
-discord
-- enable community
-- add forum for q&a
-- add forum for feature requests/feedback
-- github should be source of truth
-  - discord answers should point to github answers
-  - if an answer does not exist on github, it should be created there
-
-personell
-- community managers
-- discord mods
-- developers?
+- [x] **Discord**
+  - [x] Enable Community
+  - [x] Add Forum for Q&A
+  - [x] Add Forum for Feature Requests/Feedback
+  - [ ] GitHub Should Be Source of Truth
+    - [ ] Discord Answers Should Point to GitHub Answers
+    - [ ] If an Answer Does Not Exist on GitHub, It Should Be Created There
