@@ -1,6 +1,6 @@
 # Product
 
-## Near-Term Roadmap
+## Near-Term
 
 - [x] **Unified Model Configuration**
   - [x] Support configuring models via CLI, Python, and config file
@@ -28,7 +28,7 @@
   - [x] Improved docs site with examples and tutorials
   - [ ] Segmented guides based on user personas
 
-## Long-Term Roadmap
+## Long-Term
 
 - [x] **Open Source Model Support**
   - [x] Integrations for Claude, Mixture of Experts, Code Llama, etc.
